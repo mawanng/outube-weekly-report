@@ -1,1 +1,32 @@
-{}
+{
+  "1576368015409156293": {
+    "summary_message_id": "1576368014121636142",
+    "video_id": "5rkiDsBk_Mo",
+    "category": "썸네일러",
+    "option_set": "thumbnailer"
+  },
+  "1576368023902756987": {
+    "summary_message_id": "1576368014121636142",
+    "video_id": "nghUkKLkGno",
+    "category": "제작자",
+    "option_set": "creator"
+  },
+  "1576368031938908365": {
+    "summary_message_id": "1576368014121636142",
+    "video_id": "S0zOu51Vqj4",
+    "category": "제작자",
+    "option_set": "creator"
+  },
+  "1576368041648717855": {
+    "summary_message_id": "1576368014121636142",
+    "video_id": "ULdl2nOz-EE",
+    "category": "제작자",
+    "option_set": "creator"
+  },
+  "1576368048892285175": {
+    "summary_message_id": "1576368014121636142",
+    "video_id": "Z-uu865ucNc",
+    "category": "제작자",
+    "option_set": "creator"
+  }
+}
